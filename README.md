@@ -2,7 +2,7 @@
 
 **Fourier Neural Operator (FNO) vs U-Net vs DeepONet as surrogates for 2D steady heat conduction, plus an honest test of surrogate-based layout optimisation. Every design the surrogate proposes is re-checked with a verified finite-volume solver.**
 
-[Showcase page](https://dgh19981102-max.github.io/fno-thermal-design/) · [Full results tables](results/summary/RESULTS.md) · [中文说明](README_zh.md) · MIT licence
+[![CI](https://github.com/dgh19981102-max/fno-thermal-design/actions/workflows/ci.yml/badge.svg)](https://github.com/dgh19981102-max/fno-thermal-design/actions/workflows/ci.yml) · [Showcase page](https://dgh19981102-max.github.io/fno-thermal-design/) · [Full results tables](results/summary/RESULTS.md) · [中文说明](README_zh.md) · MIT licence
 
 ![Surrogate optimisation vs solver optimisation](docs/figures/optimization_case0.png)
 
