@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, solver, or surrogate comparison in your work, please cite it as below."
+title: "Neural-Operator Surrogates for 2D Thermal Design: FNO vs U-Net vs DeepONet and Adjoint Baseline"
+type: software
+authors:
+  - name: "dgh19981102-max"
+repository-code: "https://github.com/dgh19981102-max/fno-thermal-design"
+url: "https://dgh19981102-max.github.io/fno-thermal-design/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - fourier-neural-operator
+  - scientific-machine-learning
+  - heat-conduction
+  - surrogate-optimization
+  - adjoint-method
+  - pytorch
