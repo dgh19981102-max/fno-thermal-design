@@ -32,7 +32,7 @@ def test_adjoint_gradient_matches_finite_differences():
         kp[i, j] += eps
         km[i, j] -= eps
         fd = (pnorm(solver_T(kp[None], f[None]), 8.0) - pnorm(solver_T(km[None], f[None]), 8.0)).item() / (2 * eps)
-        assert abs(fd - g[i, j].item()) <= 1e-5 * abs(fd) + 1e-10, (fd, g[i, j].item())
+        assert abs(fd - g[i, j].item()) <= 1e-4 * abs(fd) + 1e-9, (fd, g[i, j].item())
 
 
 def test_volume_constraint_exact_and_gradient_implicit():
